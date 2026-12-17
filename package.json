@@ -1,17 +1,24 @@
 {
-  "name":"3d-motion-portfolio",
-  "private":true,
-  "version":"0.1.0",
-  "type":"module",
-  "scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},
-  "dependencies":{
-    "@react-three/drei":"latest",
-    "@react-three/fiber":"latest",
-    "gsap":"latest",
-    "lucide-react":"latest",
-    "react":"latest",
-    "react-dom":"latest",
-    "three":"latest"
+  "name": "3d-motion-portfolio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "devDependencies":{"@vitejs/plugin-react":"latest","vite":"latest"}
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "gsap": "3.15.1",
+    "lucide-react": "1.94.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.3.1",
+    "vite": "8.4.4"
+  }
 }
